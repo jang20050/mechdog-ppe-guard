@@ -1,0 +1,26 @@
+{
+  "models": [
+    "sh17_yolo8s.pt"
+  ],
+  "imgsz": 320,
+  "flip_tta": true,
+  "min_conf": {
+    "default": 0.35,
+    "person": 0.3,
+    "helmet": 0.35,
+    "vest": 0.35,
+    "boots": 0.25,
+    "extra": 0.35
+  },
+  "ignore_classes": [],
+  "smooth_frames": 6,
+  "ok_frames_needed": 4,
+  "cam_port": "COM8",
+  "dog_port": "COM7",
+  "camera": {
+    "aec_target": 34,
+    "saturation": 76,
+    "_note": "GC2145 기본 64/48. 모니터 촬영 과노출 줄이려고 34/76 (captures/session 비교 결과). 바꾸면 usecase.py 기준값 다시 측정"
+  },
+  "camera_profile": "ae34_s76"
+}

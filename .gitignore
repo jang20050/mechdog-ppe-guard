@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+models/*.pt
+models/*.part
+# 로봇마다 다른 것 (실행 중 저장되는 화면, 화면 보정값)
+captures/*.png
+captures/ok/
+captures/ng/
+refs/
+# 펌웨어 빌드 결과
+firmware/**/build/

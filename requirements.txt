@@ -1,0 +1,11 @@
+# Python 3.12 권장
+# Windows '스마트 앱 컨트롤'이 켜진 PC 에서는 최신 torch(2.9+) DLL 이 차단될 수 있어 2.5.1 로 고정 (CPU 버전으로 충분)
+#   pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1
+torchvision==0.20.1
+ultralytics==8.4.228
+# 같은 이유로 최신 polars 가 느려지거나 막힐 수 있어 고정
+polars==1.9.0
+opencv-python
+numpy
+pyserial
